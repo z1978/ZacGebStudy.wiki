@@ -1,6 +1,6 @@
 Welcome to the ZacGebStudy wiki!
-
-x<?xml version="1.0" encoding="UTF-8"?>
+.classpath
+<?xml version="1.0" encoding="UTF-8"?>
 <classpath>
 	<classpathentry kind="src" path="src/test/groovy"/>
 	<classpathentry kind="src" path="src/main/groovy"/>
